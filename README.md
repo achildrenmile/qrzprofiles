@@ -27,6 +27,15 @@ Light alpine theme with rose/mauve accents. Outdoor magazine style.
 - Summit photo gallery
 - OE8JOTA / Next Generation
 
+### [OE8AKY](https://www.qrz.com/db/OE8AKY) — `oe8aky_qrz_page.html`
+
+Warm mountain sunset theme: dusk blue, orange and fir green.
+
+- About section with portrait
+- Outdoor radio / Hohe Tauern weekend
+- QSL info (direct)
+- KÄRNTEN FUNKT membership with logo
+
 ## Usage
 
 1. Open the `.html` file for the callsign

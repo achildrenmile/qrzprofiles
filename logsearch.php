@@ -145,19 +145,20 @@ button{background:#7b2d8e;border:none;border-radius:8px;padding:8px 16px;color:#
 .upd{text-align:right;color:#c4aed0;font-size:0.65rem;margin-top:0.3rem}
 a{color:#7b2d8e}
 <?php else: ?>
-body{font-family:system-ui,-apple-system,sans-serif;background:#0f172a;color:#f1f5f9;padding:0.75rem;font-size:0.85rem}
-.card{background:#1e293b;border:1px solid #334155;border-radius:8px;overflow:hidden;margin-bottom:0.75rem}
-.ch{padding:.35rem .6rem;background:#1a2744;font-size:.68rem;font-weight:600;color:#94a3b8;letter-spacing:.05em;text-transform:uppercase}
+body{font-family:'Courier New',Courier,monospace;background:#0a0f0b;color:#c8e6d0;padding:0.75rem;font-size:0.85rem}
+.card{background:#0f1711;border:1px solid #21402b;border-radius:8px;overflow:hidden;margin-bottom:0.75rem}
+.ch{padding:.35rem .6rem;background:#16231a;font-size:.68rem;font-weight:600;color:#8fb59b;letter-spacing:.05em;text-transform:uppercase}
 table{width:100%;border-collapse:collapse}
-th{text-align:left;padding:.3rem .5rem;color:#64748b;font-size:.68rem;font-weight:500;border-bottom:1px solid #334155;text-transform:uppercase;letter-spacing:.05em}
-td{padding:.3rem .5rem;font-size:.8rem;border-bottom:1px solid #1a2744}
-td:first-child{color:#e2e8f0;font-weight:700;font-family:'Courier New',monospace}
-td:not(:first-child){color:#94a3b8}
+th{text-align:left;padding:.3rem .5rem;color:#6b8f77;font-size:.68rem;font-weight:500;border-bottom:1px solid #21402b;text-transform:uppercase;letter-spacing:.05em}
+td{padding:.3rem .5rem;font-size:.8rem;border-bottom:1px solid #16231a}
+td:first-child{color:#e6f5ea;font-weight:700;font-family:'Courier New',monospace}
+td:not(:first-child){color:#8fb59b}
 .sr{display:flex;gap:8px;margin-bottom:0.5rem}
-input[name=call]{flex:1;background:#1e293b;border:1px solid #334155;border-radius:8px;padding:8px 12px;color:#f1f5f9;font-size:0.85rem;outline:none}
-button{background:#3b82f6;border:none;border-radius:8px;padding:8px 16px;color:#fff;font-weight:600;cursor:pointer;white-space:nowrap}
-.st{color:#64748b;font-size:0.7rem;margin-bottom:0.5rem}
-.upd{text-align:right;color:#334155;font-size:0.65rem;margin-top:0.3rem}
+input[name=call]{flex:1;background:#0f1711;border:1px solid #21402b;border-radius:8px;padding:8px 12px;color:#c8e6d0;font-size:0.85rem;outline:none}
+button{background:#4ade80;border:none;border-radius:8px;padding:8px 16px;color:#0a0f0b;font-weight:700;cursor:pointer;white-space:nowrap}
+.st{color:#6b8f77;font-size:0.7rem;margin-bottom:0.5rem}
+.upd{text-align:right;color:#3d6b4c;font-size:0.65rem;margin-top:0.3rem}
+a{color:#4ade80}
 <?php endif; ?>
 </style>
 </head>
@@ -179,9 +180,9 @@ button{background:#3b82f6;border:none;border-radius:8px;padding:8px 16px;color:#
 <?php foreach (($stats['recent'] ?? []) as $i => $q2):
     if ($theme === 'light' && $s_param === 'oe8cni') $bg = ($i % 2 === 0) ? ' style="background:#f1f5f9"' : '';
     elseif ($light) $bg = ($i % 2 === 0) ? ' style="background:#f5f0fb"' : '';
-    else $bg = ($i % 2 === 0) ? ' style="background:#172032"' : '';
+    else $bg = ($i % 2 === 0) ? ' style="background:#121d15"' : '';
 ?>
-<tr<?= $bg ?>><td style="font-family:inherit;<?= ($theme === 'light' && $s_param === 'oe8cni') ? 'color:#1e40af' : ($light ? 'color:#7b2d8e' : 'color:#94a3b8') ?>;font-weight:400"><?= fmt_date($q2['d']) ?></td><td><?= fmt_time($q2['t']) ?></td><td><?= htmlspecialchars($q2['c']) ?></td><td><?= htmlspecialchars($q2['b']) ?></td><td><?= htmlspecialchars($q2['m']) ?></td></tr>
+<tr<?= $bg ?>><td style="font-family:inherit;<?= ($theme === 'light' && $s_param === 'oe8cni') ? 'color:#1e40af' : ($light ? 'color:#7b2d8e' : 'color:#8fb59b') ?>;font-weight:400"><?= fmt_date($q2['d']) ?></td><td><?= fmt_time($q2['t']) ?></td><td><?= htmlspecialchars($q2['c']) ?></td><td><?= htmlspecialchars($q2['b']) ?></td><td><?= htmlspecialchars($q2['m']) ?></td></tr>
 <?php endforeach; ?>
 </tbody>
 </table>
@@ -201,9 +202,9 @@ button{background:#3b82f6;border:none;border-radius:8px;padding:8px 16px;color:#
 <?php elseif ($error): ?>
 <div class="st"><?= htmlspecialchars($error) ?></div>
 <?php elseif (empty($results)): ?>
-<div class="st">Kein QSO mit <strong style="color:<?= $light ? '#1e293b' : '#f1f5f9' ?>"><?= htmlspecialchars($q) ?></strong> gefunden.</div>
+<div class="st">Kein QSO mit <strong style="color:<?= $light ? '#1e293b' : '#e6f5ea' ?>"><?= htmlspecialchars($q) ?></strong> gefunden.</div>
 <?php else: ?>
-<div class="st"><?= count($results) === 1 ? '1 Callsign' : count($results).' Callsigns' ?> für <strong style="color:<?= $light ? '#1e293b' : '#f1f5f9' ?>"><?= htmlspecialchars($q) ?></strong></div>
+<div class="st"><?= count($results) === 1 ? '1 Callsign' : count($results).' Callsigns' ?> für <strong style="color:<?= $light ? '#1e293b' : '#e6f5ea' ?>"><?= htmlspecialchars($q) ?></strong></div>
 <div class="card">
 <div class="ch"><?= count($results) === 1 ? '1 Callsign' : count($results).' Callsigns' ?> für <?= htmlspecialchars($q) ?></div>
 <table>
@@ -212,7 +213,7 @@ button{background:#3b82f6;border:none;border-radius:8px;padding:8px 16px;color:#
 <?php foreach ($results as $call => $qsos): ?>
 <?php foreach ($qsos as $e): ?>
 <?php $qsl = 'https://oeradio.at/qsl-card.php?s='.urlencode($s_param).'&call='.urlencode($call).'&date='.urlencode($e[0]).'&band='.urlencode($e[1]).'&mode='.urlencode($e[2]).'&rst_s='.urlencode($e[3] ?? '').'&rst_r='.urlencode($e[4] ?? ''); ?>
-<tr><td><?= htmlspecialchars($call) ?></td><td><?= fmt_date($e[0]) ?></td><td><?= htmlspecialchars($e[1]) ?></td><td><?= htmlspecialchars($e[2]) ?></td><td><a href="<?= $qsl ?>" target="_blank" style="color:#3b82f6;font-size:.68rem;border:1px solid #1e3a5f;padding:2px 7px;border-radius:4px;white-space:nowrap;text-decoration:none">QSL ↓</a></td></tr>
+<tr><td><?= htmlspecialchars($call) ?></td><td><?= fmt_date($e[0]) ?></td><td><?= htmlspecialchars($e[1]) ?></td><td><?= htmlspecialchars($e[2]) ?></td><td><a href="<?= $qsl ?>" target="_blank" style="color:<?= $light ? '#3b82f6' : '#4ade80' ?>;font-size:.68rem;border:1px solid #1e3a5f;padding:2px 7px;border-radius:4px;white-space:nowrap;text-decoration:none">QSL ↓</a></td></tr>
 <?php endforeach; ?>
 <?php endforeach; ?>
 </tbody>

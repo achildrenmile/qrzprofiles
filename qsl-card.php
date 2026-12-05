@@ -99,15 +99,15 @@ if ($kaernt) {
     $c_btn2bd = '#d4bde0';  $c_btn2t  = '#7b2d8e';
     $c_hint   = '#9a6aaa';
 } else {
-    $c_bg1    = '#1e293b';  $c_bg2    = '#0f172a';
-    $c_border = '#334155';  $c_acc    = '#3b82f6';
-    $c_sub    = '#475569';  $c_sep    = '#334155';
-    $c_box_bg = '#0f172a';  $c_box_bd = '#334155';
-    $c_lbl    = '#475569';  $c_val    = '#f1f5f9';
-    $c_footer = '#334155';  $c_page   = '#0f172a';
-    $c_btn    = '#3b82f6';  $c_btn2bg = '#1e293b';
-    $c_btn2bd = '#334155';  $c_btn2t  = '#94a3b8';
-    $c_hint   = '#475569';
+    $c_bg1    = '#0f1711';  $c_bg2    = '#0a0f0b';
+    $c_border = '#21402b';  $c_acc    = '#4ade80';
+    $c_sub    = '#6b8f77';  $c_sep    = '#21402b';
+    $c_box_bg = '#0a0f0b';  $c_box_bd = '#21402b';
+    $c_lbl    = '#6b8f77';  $c_val    = '#e6f5ea';
+    $c_footer = '#3d6b4c';  $c_page   = '#0a0f0b';
+    $c_btn    = '#4ade80';  $c_btn2bg = '#0f1711';
+    $c_btn2bd = '#21402b';  $c_btn2t  = '#8fb59b';
+    $c_hint   = '#6b8f77';
 }
 
 // Build SVG string
@@ -184,7 +184,7 @@ header('Cache-Control: no-store');
 body{background:<?= $c_page ?>;color:<?= ($light || $kaernt) ? '#2d2d2d' : '#fff1f2' ?>;font-family:system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:1.5rem;gap:1.2rem}
 svg{max-width:100%;height:auto;border-radius:10px;<?= $light ? 'box-shadow:0 4px 24px rgba(123,45,142,.12)' : ($kaernt ? 'box-shadow:0 4px 24px rgba(30,64,175,.1)' : '') ?>}
 .btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-button,a.btn{background:<?= $c_btn ?>;color:#fff;border:none;border-radius:8px;padding:10px 22px;font-size:.9rem;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button,a.btn{background:<?= $c_btn ?>;color:<?= ($light || $kaernt) ? '#fff' : '#0a0f0b' ?>;border:none;border-radius:8px;padding:10px 22px;font-size:.9rem;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 a.btn.pr{background:<?= $c_btn2bg ?>;border:1px solid <?= $c_btn2bd ?>;color:<?= $c_btn2t ?>}
 .hint{color:<?= $c_hint ?>;font-size:.75rem}
 </style>

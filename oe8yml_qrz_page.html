@@ -1,128 +1,182 @@
 <style>
-.oe8y *{box-sizing:border-box;margin:0;padding:0}.oe8y{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;background:#0f172a;color:#f1f5f9;max-width:920px;margin:0 auto;padding:min(1.5rem,2vw);line-height:1.55;font-size:1.05rem}.oe8y a{color:#3b82f6;text-decoration:none}.oe8y-hero{background:linear-gradient(135deg,#1e293b,#0f172a);border:1px solid #334155;border-radius:12px;padding:min(3rem,5vw) min(1.5rem,3vw);text-align:center;margin-bottom:2rem}.oe8y-onair{display:inline-flex;align-items:center;gap:8px;background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.3);border-radius:99px;padding:6px 20px;margin-bottom:1.5rem;font-size:.7rem;letter-spacing:2px;color:#ef4444;font-weight:600;text-transform:uppercase}.oe8y-onair i{width:8px;height:8px;border-radius:50%;background:#ef4444;display:inline-block}.oe8y-call{font-family:'Courier New',monospace;font-size:clamp(2.5rem,8vw,4.5rem);font-weight:900;letter-spacing:clamp(4px,1vw,12px);color:#3b82f6;margin:1rem 0;line-height:1.1}.oe8y-phon{font-size:.95rem;color:#94a3b8;letter-spacing:1px;margin-bottom:1rem;font-weight:500}.oe8y-hinf{display:flex;justify-content:center;gap:8px 20px;flex-wrap:wrap;font-size:.85rem;color:#cbd5e1}.oe8y-hinf span{background:#1e293b;padding:6px 14px;border-radius:8px;border:1px solid #334155;font-weight:500}.oe8y-g{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:2rem}.oe8y-g1{display:grid;grid-template-columns:1fr;gap:2rem;margin-bottom:2rem}.oe8y-c{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:1.5rem}.oe8y-ch{display:flex;align-items:center;gap:10px;margin-bottom:1.2rem;padding-bottom:12px;border-bottom:1px solid #334155}.oe8y-ci{width:32px;height:32px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}.oe8y-ct{font-size:.9rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#f1f5f9}.ia{background:rgba(59,130,246,.15);color:#3b82f6}.ig{background:rgba(34,197,94,.15);color:#22c55e}.ib{background:rgba(14,165,233,.15);color:#0ea5e9}.ir{background:rgba(239,68,68,.15);color:#ef4444}.oe8y-about{display:flex;gap:1.5rem;align-items:flex-start}.oe8y-photo{width:110px;height:110px;border-radius:12px;object-fit:cover;border:2px solid #334155;flex-shrink:0}.oe8y-atxt{flex:1}.oe8y-atxt p{margin-bottom:10px;color:#e2e8f0;font-size:.9rem;line-height:1.6}.oe8y-contact{margin-top:1rem;padding-top:1rem;border-top:1px solid #334155}.oe8y-contact div{display:flex;align-items:center;gap:10px;padding:6px 0;color:#94a3b8;font-size:.85rem}.oe8y-bg{display:flex;flex-wrap:wrap;gap:8px}.oe8y-b{display:inline-block;padding:6px 12px;border-radius:8px;font-family:'Courier New',monospace;font-size:.78rem;font-weight:600;letter-spacing:.5px}.bb{background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25)}.bv{background:rgba(14,165,233,.12);color:#38bdf8;border:1px solid rgba(14,165,233,.25)}.bd{background:rgba(34,197,94,.12);color:#4ade80;border:1px solid rgba(34,197,94,.25)}.oe8y-ml{font-size:.75rem;text-transform:uppercase;letter-spacing:1.2px;color:#64748b;margin-bottom:10px;font-weight:600}.oe8y-iw{border-radius:8px;overflow:hidden;border:1px solid #334155;background:#fff;padding:2px}.oe8y-iw iframe{width:100%;border:none;display:block;background:#fff}.oe8y-dt{width:100%;border-collapse:collapse}.oe8y-dt td{padding:10px 12px;font-size:.85rem;border-bottom:1px solid #334155}.oe8y-dt tr:last-child td{border-bottom:none}.oe8y-dt td:first-child{color:#94a3b8;white-space:nowrap;width:100px;font-weight:500}.oe8y-dt td:last-child{color:#f1f5f9;font-family:'Courier New',monospace;font-weight:600}.oe8y-lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:1rem;align-items:center;justify-items:center}.oe8y-li{background:#0f172a;border-radius:12px;padding:12px;display:flex;align-items:center;justify-content:center;height:74px;width:100%;border:1px solid #334155}.oe8y-li img{max-height:52px;max-width:100%;object-fit:contain}.oe8y-qg{display:flex;flex-wrap:wrap;gap:10px}.oe8y-qb{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:8px;font-size:.82rem;font-weight:600}.qa{background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.25);color:#4ade80}.qm{background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.25);color:#60a5fa}@media(max-width:700px){.oe8y-g{grid-template-columns:1fr}.oe8y-about{flex-direction:column;align-items:center;text-align:center}.oe8y-photo{width:90px;height:90px}.oe8y{padding:1rem}.oe8y-hero{padding:2rem 1.5rem}.oe8y-c{padding:1.2rem}.oe8y-lg{grid-template-columns:repeat(auto-fit,minmax(70px,1fr))}}
+.oe8y *{box-sizing:border-box;margin:0;padding:0}.oe8y{font-family:'Courier New',Courier,monospace;background:#0a0f0b;color:#c8e6d0;max-width:920px;margin:0 auto;padding:min(1.5rem,2vw);line-height:1.6;font-size:1rem}.oe8y a{color:#4ade80;text-decoration:none;border-bottom:1px dotted #2f6b45}.oe8y-term{background:#0f1711;border:1px solid #21402b;border-radius:8px;margin-bottom:1.75rem;overflow:hidden}.oe8y-bar{background:#16231a;border-bottom:1px solid #21402b;padding:8px 14px;font-size:.72rem;color:#6b8f77;letter-spacing:1px;display:flex;align-items:center;gap:8px}.oe8y-bar i{width:9px;height:9px;border-radius:50%;display:inline-block}.oe8y-hero{text-align:center;padding:min(2.5rem,5vw) min(1.5rem,3vw) 2rem}.oe8y-prompt{color:#6b8f77;font-size:.82rem;text-align:left;margin-bottom:1.2rem}.oe8y-prompt b{color:#4ade80;font-weight:400}.oe8y-prompt em{color:#fbbf24;font-style:normal}.oe8y-tag{color:#3d6b4c;font-size:clamp(.8rem,2.5vw,1.1rem)}.oe8y-call{font-size:clamp(2.6rem,9vw,5rem);font-weight:900;letter-spacing:clamp(3px,1vw,10px);color:#4ade80;line-height:1.1;text-shadow:0 0 18px rgba(74,222,128,.45)}.oe8y-phon{font-size:.88rem;color:#8fb59b;letter-spacing:1px;margin:.9rem 0 1.2rem}.oe8y-hinf{display:flex;justify-content:center;gap:8px 12px;flex-wrap:wrap;font-size:.8rem;margin-top:.4rem}.oe8y-hinf span{border:1px solid #21402b;background:#0a0f0b;padding:4px 12px;border-radius:4px;color:#a7d4b5}.oe8y-q{color:#fbbf24;margin-top:1.4rem;font-size:.88rem}.oe8y-g{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem;margin-bottom:1.75rem}.oe8y-g1{display:grid;grid-template-columns:1fr;gap:1.75rem;margin-bottom:1.75rem}.oe8y-c{background:#0f1711;border:1px solid #21402b;border-radius:8px;padding:1.4rem}.oe8y-ch{margin-bottom:1.1rem;padding-bottom:10px;border-bottom:1px dashed #21402b;font-size:.95rem;font-weight:700;color:#4ade80}.oe8y-ch .t1{color:#3d6b4c;font-weight:400}.oe8y-ch .t2{color:#fbbf24}.oe8y-about{display:flex;gap:1.4rem;align-items:flex-start}.oe8y-photo{width:120px;height:120px;border-radius:6px;object-fit:cover;border:2px solid #21402b;flex-shrink:0}.oe8y-atxt{flex:1}.oe8y-atxt p{margin-bottom:10px;color:#c8e6d0;font-size:.88rem;line-height:1.65}.oe8y-atxt strong{color:#fbbf24}.oe8y-contact{margin-top:1rem;padding-top:1rem;border-top:1px dashed #21402b}.oe8y-contact div{padding:4px 0;color:#8fb59b;font-size:.82rem}.oe8y-bg{display:flex;flex-wrap:wrap;gap:7px}.oe8y-b{display:inline-block;padding:4px 10px;border-radius:4px;font-size:.76rem;font-weight:700;letter-spacing:.4px}.bb{background:rgba(74,222,128,.08);color:#4ade80;border:1px solid rgba(74,222,128,.28)}.bv{background:rgba(251,191,36,.08);color:#fbbf24;border:1px solid rgba(251,191,36,.28)}.bd{background:rgba(56,189,248,.08);color:#38bdf8;border:1px solid rgba(56,189,248,.28)}.oe8y-ml{font-size:.72rem;text-transform:uppercase;letter-spacing:2px;color:#5b7f67;margin-bottom:9px}.oe8y-iw{border-radius:6px;overflow:hidden;border:1px solid #21402b;background:#fff;padding:2px}.oe8y-iw iframe{width:100%;border:none;display:block;background:#fff}.oe8y-dt{width:100%;border-collapse:collapse}.oe8y-dt td{padding:9px 6px;font-size:.84rem;border-bottom:1px dashed #21402b}.oe8y-dt tr:last-child td{border-bottom:none}.oe8y-dt td:first-child{color:#6b8f77;white-space:nowrap;width:100px}.oe8y-dt td:last-child{color:#e6f5ea;font-weight:700}.oe8y-qg{display:flex;flex-wrap:wrap;gap:9px}.oe8y-qb{display:inline-block;padding:6px 14px;border-radius:4px;font-size:.8rem;font-weight:700}.qa{background:rgba(74,222,128,.08);border:1px solid rgba(74,222,128,.28);color:#4ade80}.qm{background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.28);color:#fbbf24}@keyframes oe8y-ping{0%{box-shadow:0 0 0 0 rgba(251,191,36,.45)}80%,100%{box-shadow:0 0 0 14px rgba(251,191,36,0)}}@keyframes oe8y-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes oe8y-blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes oe8y-beam{0%,100%{filter:drop-shadow(0 0 0 rgba(251,191,36,0))}50%{filter:drop-shadow(0 0 9px rgba(251,191,36,.8))}}@keyframes oe8y-neon{0%,100%{text-shadow:0 0 12px rgba(74,222,128,.35)}50%{text-shadow:0 0 26px rgba(74,222,128,.75)}}.oe8y-cur{animation:oe8y-blink 1s steps(1) infinite;color:#4ade80}.oe8y-call{animation:oe8y-neon 3s ease-in-out infinite}.oe8y-kfa{display:block;flex-shrink:0;border:none;border-radius:8px;animation:oe8y-ping 2.4s ease-out infinite}.oe8y-kfa img{display:block;width:96px;height:96px;border-radius:8px;border:1px solid #21402b;animation:oe8y-float 3s ease-in-out infinite,oe8y-beam 3s ease-in-out infinite}.oe8y-kfh img{animation:oe8y-beam 3s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.oe8y-cur,.oe8y-call,.oe8y-kfh img,.oe8y-kfa,.oe8y-kfa img{animation:none}}@media(max-width:700px){.oe8y-g{grid-template-columns:1fr}.oe8y-about{flex-direction:column;align-items:center}.oe8y-atxt{text-align:left}.oe8y-photo{width:96px;height:96px}.oe8y{padding:1rem}.oe8y-c{padding:1.1rem}.oe8y-prompt{font-size:.74rem}}
 </style>
 <div class="oe8y">
+<div class="oe8y-term">
+<div class="oe8y-bar"><i style="background:#ef4444"></i><i style="background:#fbbf24"></i><i style="background:#4ade80"></i><span style="margin-left:8px">oe8yml@shack:~</span></div>
 <div class="oe8y-hero">
-<div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:1rem"><a href="https://oeradio.at" target="_blank"><img src="https://achildrenmile.github.io/qrzprofiles/oeradiokl.png" alt="OERadio" style="height:36px"></a><div class="oe8y-onair" style="margin-bottom:0"><i></i> ON AIR</div></div>
+<div class="oe8y-prompt"><b>oe8yml@shack</b>:<em>~</em>$ whoami<span class="oe8y-cur">_</span></div>
+<div style="display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:1.2rem;flex-wrap:wrap"><a href="https://oeradio.at" target="_blank" style="border:none"><img src="https://achildrenmile.github.io/qrzprofiles/oeradiokl.png" alt="OERadio" style="height:36px"></a><a class="oe8y-kfh" href="https://kaernten-funkt.at/" target="_blank" title="K&Auml;RNTEN FUNKT" style="border:none"><img src="https://kaernten-funkt.at/wp-content/uploads/2026/04/kaernten-funkt-logo.jpg" alt="K&Auml;RNTEN FUNKT" style="height:60px;width:60px;border-radius:6px;border:1px solid #21402b;display:block"></a></div>
+<div class="oe8y-tag">&lt;callsign&gt;</div>
 <div class="oe8y-call">OE8YML</div>
+<div class="oe8y-tag">&lt;/callsign&gt;</div>
 <div class="oe8y-phon">Oscar Echo Eight &middot; Yet another Markup Language</div>
-<div class="oe8y-hinf">
-<span>&#9678; JN66TO</span><span>ITU 28</span><span>CQ 15</span><span>QRV since 2022</span>
-</div>
-<div style="font-style:italic;color:#64748b;margin-top:1.2rem;font-size:.9rem">&ldquo;Let your enthusiasm cause QRM&rdquo;</div>
-</div>
-<div class="oe8y-g">
-<div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ib">&#9786;</span><span class="oe8y-ct">About</span></div>
-<div class="oe8y-about">
-<img class="oe8y-photo" src="https://oeradio.at/wp-content/uploads/2025/06/oe8yml_Michael_png_orig.jpg" alt="OE8YML">
-<div class="oe8y-atxt">
-<p><strong>Michael &ldquo;Michi&rdquo;</strong> from Carinthia, Austria.</p>
-<p>Operating from the shack, outdoors &amp; hilltops. Passionate about open-source, digital modes &amp; DX.</p>
-<div class="oe8y-contact">
-<div><span>&#9742;</span> HAMSIP: 00633280936153</div>
-<div><span>&#9993;</span> <a href="mailto:kontakt@oeradio.at">kontakt@oeradio.at</a></div>
-</div>
-</div>
-</div>
-</div>
-<div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ia">&#9874;</span><span class="oe8y-ct">QRV</span></div>
-<div class="oe8y-ml">Bands &mdash; 160m to 13cm</div>
-<div class="oe8y-bg" style="margin-bottom:14px">
-<span class="oe8y-b bb">160m</span><span class="oe8y-b bb">80m</span><span class="oe8y-b bb">40m</span><span class="oe8y-b bb">30m</span><span class="oe8y-b bb">20m</span><span class="oe8y-b bb">17m</span><span class="oe8y-b bb">15m</span><span class="oe8y-b bb">12m</span><span class="oe8y-b bb">10m</span><span class="oe8y-b bb">6m</span><span class="oe8y-b bb">2m</span><span class="oe8y-b bb">70cm</span><span class="oe8y-b bb">23cm</span><span class="oe8y-b bb">13cm</span><span class="oe8y-b bb">QO-100</span>
-</div>
-<div class="oe8y-ml">Voice</div>
-<div class="oe8y-bg" style="margin-bottom:14px"><span class="oe8y-b bv">SSB</span><span class="oe8y-b bv">FM</span></div>
-<div class="oe8y-ml">Digital</div>
-<div class="oe8y-bg"><span class="oe8y-b bd">FT8</span><span class="oe8y-b bd">FT4</span><span class="oe8y-b bd">FT2</span><span class="oe8y-b bd">DMR</span><span class="oe8y-b bd">C4FM</span><span class="oe8y-b bd">D-Star</span><span class="oe8y-b bd">M17</span></div>
+<div class="oe8y-hinf"><span>&#9678; JN66TO</span><span>ITU 28</span><span>CQ 15</span><span>QRV since 2022</span></div>
+<div class="oe8y-q">// Let your enthusiasm cause QRM</div>
 </div>
 </div>
 <div class="oe8y-g1"><div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ia">&#9881;</span><span class="oe8y-ct">Station Equipment</span></div>
-<div class="oe8y-ml">Transceivers</div>
-<div class="oe8y-bg" style="margin-bottom:14px"><span class="oe8y-b bb">Yaesu FT-991A</span><span class="oe8y-b bb">Icom IC-705</span><span class="oe8y-b bb">Yaesu FT-857D</span><span class="oe8y-b bb">Yaesu FT-817</span><span class="oe8y-b bb">Yaesu FTM-200DE</span><span class="oe8y-b bb">Kenwood TS-700A</span><span class="oe8y-b bb">Yaesu FT-290R</span><span class="oe8y-b bb">Anytone AT-D878UV II</span><span class="oe8y-b bb">QDX</span><span class="oe8y-b bb">Several Handhelds</span></div>
-<div class="oe8y-ml">Amplifiers &amp; Tuners</div>
-<div class="oe8y-bg" style="margin-bottom:14px"><span class="oe8y-b bv">ATU-100</span><span class="oe8y-b bv">Micro PA-100</span><span class="oe8y-b bv">Micro PA-50</span><span class="oe8y-b bv">23cm Transverter</span></div>
-<div class="oe8y-ml">SDR &amp; Satellite</div>
-<div class="oe8y-bg" style="margin-bottom:14px"><span class="oe8y-b bd">Adalm Pluto</span><span class="oe8y-b bd">Pluto+</span><span class="oe8y-b bd">MSI-2500 SDR</span><span class="oe8y-b bd">QO-100 / Langstone</span></div>
-<div class="oe8y-ml">Antennas</div>
-<div class="oe8y-bg" style="margin-bottom:14px"><span class="oe8y-b bb">Multiband Dipol</span><span class="oe8y-b bb">EFHW</span><span class="oe8y-b bb">EFRW</span><span class="oe8y-b bb">JPC-7</span><span class="oe8y-b bb">PAC-12</span><span class="oe8y-b bb">Diamond X200</span><span class="oe8y-b bb">Diamond X5000N</span><span class="oe8y-b bb">HaloLoop</span><span class="oe8y-b bb">2m Dipol</span><span class="oe8y-b bb">Homebrew Antennas</span></div>
-<div class="oe8y-ml">Test &amp; Measurement</div>
-<div class="oe8y-bg"><span class="oe8y-b bv">Schlumberger Stabilock 4021</span><span class="oe8y-b bv">R&amp;S URV4</span><span class="oe8y-b bv">BG7TBL GNSS Osc.</span><span class="oe8y-b bv">BG7TBL Freq. Counter</span><span class="oe8y-b bv">NanoVNA</span><span class="oe8y-b bv">TinySA</span></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">about</span><span class="t1">&gt;</span></div>
+<div class="oe8y-about">
+<img class="oe8y-photo" src="https://oeradio.at/wp-content/uploads/2025/06/oe8yml_Michael_png_orig.jpg" alt="OE8YML">
+<div class="oe8y-atxt">
+<p><strong>Michael &ldquo;Michi&rdquo;</strong> from Carinthia, Austria, licensed since 2022 and still getting that grin every time a weak signal comes out of the noise.</p>
+<p>I operate from the shack, from hilltops and from parks. Open-source is my default: Wavelog, Langstone, WebRX and a lot of glue code in between. If there&rsquo;s a mode or a protocol, I probably want to poke at it.</p>
+<p>Besides DX and digital modes I like portable activations (SOTA &amp; POTA) and getting the next generation excited about radio through scouting. I run <a href="https://oeradio.at" target="_blank">OERadio.AT</a> for the same reason: radio is better when it&rsquo;s open, friendly and fun.</p>
+<p style="color:#8fb59b"><strong>Do things together and walk the talk.</strong> Build it, activate it, share what you learned, and take someone along on the way. Complaining about the hobby never put a single new station on the air; helping someone get their first QSO does.</p>
+<p style="color:#8fb59b">Someone tells you &ldquo;that will never work&rdquo;? Try it yourself and find your own way. Not everyone who sounds sure of themselves has actually tried it. Come on air with enthusiasm. The more QRM of that kind, the better.</p>
+<p style="color:#8fb59b">And if you hear someone being put down on the frequency, or others being talked about behind their back: speak up. Politely, but say it. Nobody should have to leave the hobby because of a few loud voices.</p>
+<p style="color:#8fb59b"><strong style="color:#fbbf24">Membership is what you do with it.</strong> Be the one who organises the field day, answers the newcomer&rsquo;s question and fixes the repeater.</p>
+<div class="oe8y-contact">
+<div>&#9742; HAMSIP: 00633280936153</div>
+<div>&#9993; <a href="mailto:kontakt@oeradio.at">kontakt@oeradio.at</a></div>
+</div>
+</div>
+</div>
+</div></div>
+<div class="oe8y-g1"><div class="oe8y-c">
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">why</span><span class="t1">&gt;</span></div>
+<div class="oe8y-ml">Why we do this</div>
+<p style="font-size:.88rem;margin-bottom:.9rem">Technology keeps moving, and the best way to find out what it can do is to try it together. A new mode, a mesh network, an SDR, a piece of open-source software or the question of what AI can do for ham radio is simply more fun when several people are poking at it at the same time.</p>
+<p style="font-size:.88rem;margin-bottom:.9rem">A good evening in this hobby is not only a table, a schnitzel and a chat. It is a table, a schnitzel and a node that goes live, an antenna that finally works or a bug that gets fixed. Sit together, yes, but build something while you are at it.</p>
+<p style="font-size:.88rem;margin-bottom:.9rem">A restored old radio is a beautiful thing, and we need those stories too. But time does not stand still, and a hobby that wants the next generation has to show what is possible today: software defined radio, mesh networks, open-source tools and AI. Young hams want to build, tinker and see results, so let us give them something to build on.</p>
+<p style="font-size:.88rem;margin-bottom:.9rem">That is why articles, code and tools are open here: to fork, question and improve. Everyone learns more that way, and the next newcomer does not have to start from zero.</p>
+<p style="color:#fbbf24;font-size:.88rem;margin-bottom:0">Learn together. Build it. Share it.</p>
 </div></div>
 <div class="oe8y-g">
 <div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ig">&#9854;</span><span class="oe8y-ct">Digital IDs</span></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">digital-ids</span><span class="t1">&gt;</span></div>
 <table class="oe8y-dt">
 <tr><td>DMR ID</td><td><a href="https://brandmeister.network/?page=profile&call=OE8YML" target="_blank">2320377</a></td></tr>
 <tr><td>D-Star</td><td>OE8YML</td></tr>
 <tr><td>C4FM</td><td>OE8YML</td></tr>
 <tr><td>M17</td><td>OE8YML</td></tr>
+<tr><td>HAMSIP</td><td>00633280936153</td></tr>
 <tr><td>DMR TG</td><td>TG 2328</td></tr>
 <tr><td>Repeater</td><td>OE8XFK &middot; TG 9</td></tr>
 </table>
 </div>
 <div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ir">&#9671;</span><span class="oe8y-ct">Recent Spots</span></div>
-<div class="oe8y-iw"><iframe src="https://hamalert.org/myspot?c=OE8YML&h=954f2dd2dc0d4469&dark=1" height="340" loading="lazy" scrolling="no"></iframe></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">spots</span><span class="t1">&gt;</span></div>
+<div class="oe8y-iw" style="background:#0f1711"><a href="https://hamalert.org" target="_blank" style="border:none"><img src="https://hamalert.org/myspot?c=OE8YML&h=954f2dd2dc0d4469&dark=1" alt="Recent spots of OE8YML" loading="lazy" style="width:100%;display:block"></a></div>
 </div>
 </div>
 <div class="oe8y-g1"><div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ig">&#9650;</span><span class="oe8y-ct">SOTA &mdash; Summits on the Air</span></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">sota</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">Summits on the Air</span></div>
 <div class="oe8y-iw"><iframe src="https://neon1.net/sota/myact/page?c=OE8YML&l=0&p=1" height="400" loading="lazy"></iframe></div>
 </div></div>
 <div class="oe8y-g1"><div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ig">&#9752;</span><span class="oe8y-ct">POTA &mdash; Parks on the Air</span></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">pota</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">Parks on the Air</span></div>
 <div class="oe8y-iw"><iframe src="https://pota-stats.wd4dan.net/?call=OE8YML" height="400" loading="lazy"></iframe></div>
+</div></div>
+<div class="oe8y-g1"><div class="oe8y-c">
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">meshcore</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">Carinthia &middot; LoRa 868 MHz</span></div>
+<p style="color:#c8e6d0;font-size:.88rem;margin-bottom:1rem;line-height:1.6">Off-grid, license-free LoRa mesh for Kärnten that keeps working when the internet doesn&rsquo;t. I&rsquo;m part of the <a href="https://carinthiamesh.com/" target="_blank" style="font-weight:700">CarinthiaMesh</a> network together with <a href="https://kaernten-funkt.at/meshcore/" target="_blank" style="font-weight:700">K&Auml;RNTEN FUNKT</a> (public channel <strong style="color:#fbbf24">#kf</strong>).</p>
+<div class="oe8y-bg" style="margin-bottom:12px"><span class="oe8y-b bd">MeshCore</span><span class="oe8y-b bd">LoRa 868 MHz</span><span class="oe8y-b bd">Off-grid</span><span class="oe8y-b bd">Blackout comms</span></div>
+<div class="oe8y-bg">
+<a class="oe8y-b bv" href="https://carinthiamesh.com/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; CarinthiaMesh</a>
+<a class="oe8y-b bv" href="https://map.carinthiamesh.com" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Coverage map</a>
+<a class="oe8y-b bv" href="https://kaernten-funkt.at/meshcore/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Channel #kf &amp; how to join</a>
+<a class="oe8y-b bv" href="https://mesh.kaernten-funkt.at/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Live #kf feed</a>
+<a class="oe8y-b bv" href="https://meshcorestats.kaernten-funkt.at/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Mesh stats</a>
+<a class="oe8y-b bv" href="https://kaernten-funkt.at/carinthiamesh-vortrag-video/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Intro talk (video)</a>
+</div>
+</div></div>
+<div class="oe8y-g1"><div class="oe8y-c">
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">free-radio</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">no license, no excuses</span></div>
+<p style="color:#c8e6d0;font-size:.88rem;margin-bottom:1rem;line-height:1.6">Radio doesn&rsquo;t start with an exam. Guides on <a href="https://oeradio.at/pmr-funk-lizenzfreie-kurzstreckenkommunikation/" target="_blank" style="font-weight:700">PMR446</a> and <a href="https://oeradio.at/cb-funk-kommunikation-auf-27-mhz/" target="_blank" style="font-weight:700">CB radio on 27&nbsp;MHz</a> over at OERadio.AT, the easiest way to get the next person hooked.</p>
+<div class="oe8y-bg"><span class="oe8y-b bv">PMR446</span><span class="oe8y-b bv">CB 27 MHz</span><span class="oe8y-b bd">MeshCore</span><span class="oe8y-b bd">LoRa</span></div>
+</div></div>
+<div class="oe8y-g1"><div class="oe8y-c">
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">get-licensed</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">training &amp; certification &middot; AT / DE / CH</span></div>
+<div class="oe8y-about">
+<a class="oe8y-kfa" href="https://kaernten-funkt.at/kurs/" target="_blank" title="K&Auml;RNTEN FUNKT"><img src="https://kaernten-funkt.at/wp-content/uploads/2026/04/kaernten-funkt-logo.jpg" alt="K&Auml;RNTEN FUNKT"></a>
+<div class="oe8y-atxt">
+<p style="color:#c8e6d0;font-size:.88rem;margin-bottom:1rem;line-height:1.6"><strong style="color:#fbbf24">No ham licence yet, or you know someone who wants one?</strong> Get in touch with <a href="https://kaernten-funkt.at/kurs/" target="_blank" style="font-weight:700">K&Auml;RNTEN FUNKT</a>. I took their course myself and can recommend it: hybrid (online + in person in Villach), recorded sessions, built around the CEPT/HAREC exam, so you can do it alongside work, also from Germany or Switzerland.</p>
+<div class="oe8y-bg" style="margin-bottom:12px"><span class="oe8y-b bd">CEPT / HAREC</span><span class="oe8y-b bd">Hybrid course</span><span class="oe8y-b bd">Next start: end of Feb 2027</span></div>
+<div class="oe8y-bg">
+<a class="oe8y-b bv" href="https://kaernten-funkt.at/kurs/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Amateur radio course</a><a class="oe8y-b bv" href="https://kaernten-funkt.at/kurs/vorschau/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Free taster modules</a><a class="oe8y-b bv" href="https://kaernten-funkt.at/funkpruefung/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Exam &amp; preparation</a><a class="oe8y-b bv" href="https://kaernten-funkt.at/amateurfunk-oesterreich/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Licence guide AT / DE / CH / LI</a>
+</div>
+</div>
+</div>
 </div></div>
 <div class="oe8y-g">
 <div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ia">&#9788;</span><span class="oe8y-ct">Propagation</span></div>
-<div style="text-align:center"><img src="https://www.hamqsl.com/solar101vhfpic.php" alt="Solar Data" loading="lazy" style="max-width:100%;border-radius:8px;border:1px solid #334155"></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">propagation</span><span class="t1">&gt;</span></div>
+<div style="text-align:center"><img src="https://www.hamqsl.com/solar101vhfpic.php" alt="Solar Data" loading="lazy" style="max-width:100%;border-radius:6px;border:1px solid #21402b"></div>
 </div>
 <div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ir">&#9655;</span><span class="oe8y-ct">Listen Live</span></div>
-<p style="color:#e2e8f0;font-size:.9rem;margin-bottom:1rem;line-height:1.6">Tune in to multiple bands in real-time via WebRX.AT.</p>
-<div style="text-align:center;margin:1.5rem 0"><a href="https://webrx.at" target="_blank" style="display:inline-block;padding:12px 32px;background:#3b82f6;color:#fff;border-radius:8px;font-weight:700;font-size:.9rem">&#9655; Listen on WebRX.AT</a></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">listen-live</span><span class="t1">&gt;</span></div>
+<p style="color:#c8e6d0;font-size:.88rem;margin-bottom:1rem;line-height:1.6">Tune in to multiple bands in real-time via WebRX.AT.</p>
+<div style="text-align:center;margin:1.5rem 0"><a href="https://webrx.at" target="_blank" style="display:inline-block;padding:11px 28px;background:#4ade80;color:#0a0f0b;border-radius:4px;font-weight:700;font-size:.88rem;border:none">&#9655; Listen on WebRX.AT</a></div>
 </div>
 </div>
 <div class="oe8y-g1"><div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ib">&#9993;</span><span class="oe8y-ct">OERadio News</span></div>
-<div style="border-radius:8px;overflow:hidden;border:1px solid #334155"><iframe src="https://achildrenmile.github.io/qrzprofiles/feed-widget.html" height="930" style="width:100%;border:none;display:block" loading="lazy"></iframe></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">oeradio-news</span><span class="t1">&gt;</span></div>
+<div style="border-radius:6px;overflow:hidden;border:1px solid #21402b"><iframe src="https://achildrenmile.github.io/qrzprofiles/feed-widget.html" height="930" style="width:100%;border:none;display:block" loading="lazy"></iframe></div>
 </div></div>
 <div class="oe8y-g1"><div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ia">&#9889;</span><span class="oe8y-ct">Next Generation</span></div>
-<p style="color:#e2e8f0;font-size:.9rem;margin-bottom:1rem;line-height:1.6">Active with <a href="https://www.qrz.com/db/OE8JOTA" target="_blank" style="font-weight:600"><strong>OE8JOTA</strong></a> and the <strong>Jambuleers on the Air</strong> every October &mdash; scouting meets amateur radio.</p>
-<div class="oe8y-bg"><span class="oe8y-b bb">OE8JOTA</span><span class="oe8y-b bb">JOTA</span><span class="oe8y-b bd">Jambuleers on the Air</span><span class="oe8y-b bd">Scouting &amp; Ham Radio</span></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">github</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">open-source ham radio</span></div>
+<p style="color:#c8e6d0;font-size:.88rem;margin-bottom:1rem;line-height:1.6">Walk the talk: the tools behind OERadio.AT are open source: calculators, trainers, maps, an MCP server and MeshCore helpers. Look, use, fork, improve.</p>
+<div style="margin-bottom:12px"><a class="oe8y-b bv" href="https://github.com/search?q=user%3Aachildrenmile+topic%3Ahamradio&amp;type=repositories" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28);font-size:.84rem;padding:7px 14px">&rarr; github.com/achildrenmile &middot; topic: hamradio</a></div>
+<div class="oe8y-bg"><a class="oe8y-b bb" href="https://github.com/achildrenmile/oeradio-mcp" target="_blank" style="border-bottom:1px solid rgba(74,222,128,.28)">oeradio-mcp</a><a class="oe8y-b bb" href="https://github.com/achildrenmile/funkpilot" target="_blank" style="border-bottom:1px solid rgba(74,222,128,.28)">funkpilot</a><a class="oe8y-b bb" href="https://github.com/achildrenmile/morsefleet" target="_blank" style="border-bottom:1px solid rgba(74,222,128,.28)">morsefleet</a><a class="oe8y-b bb" href="https://github.com/achildrenmile/qsobuddy" target="_blank" style="border-bottom:1px solid rgba(74,222,128,.28)">qsobuddy</a><a class="oe8y-b bb" href="https://github.com/achildrenmile/relaisblick" target="_blank" style="border-bottom:1px solid rgba(74,222,128,.28)">relaisblick</a><a class="oe8y-b bb" href="https://github.com/achildrenmile/webrx" target="_blank" style="border-bottom:1px solid rgba(74,222,128,.28)">webrx</a><a class="oe8y-b bb" href="https://github.com/achildrenmile/meshbot" target="_blank" style="border-bottom:1px solid rgba(74,222,128,.28)">meshbot</a></div>
 </div></div>
-<div class="oe8y-g1"><div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ia">&#9733;</span><span class="oe8y-ct">Clubs &amp; Memberships</span></div>
-<div class="oe8y-lg">
-<a class="oe8y-li" href="https://www.s59veg.si/" target="_blank" title="S59VEG"><img src="https://cdn-bio.qrz.com/l/oe8yml/icon.png" alt="S59VEG"></a>
-<a class="oe8y-li" href="http://xn--krnten-funkt-gcb.at/" target="_blank" title="K&auml;rnten Funkt"><img src="https://cdn-bio.qrz.com/l/oe8yml/kaerntenfunkt.png" alt="K&auml;rnten Funkt" style="max-height:52px;max-width:none;width:auto"></a>
-<a class="oe8y-li" href="https://oevsv.at" target="_blank" title="&Ouml;VSV"><img src="https://cdn-bio.qrz.com/l/oe8yml/oevsv.png?p=9be8ec8a2242359dcc8fac64193a722d" alt="&Ouml;VSV"></a>
-<a class="oe8y-li" href="https://www.qsl.net/firac-oe/" target="_blank" title="FIRAC"><img src="https://cdn-bio.qrz.com/l/oe8yml/firac.png" alt="FIRAC" style="background:#fff;border-radius:8px;padding:4px"></a>
-<a class="oe8y-li" href="https://bosarsa.oeradio.at" target="_blank" title="BOS ARSA"><img src="https://cdn-bio.qrz.com/l/oe8yml/bosarsa.jpeg?p=9be8ec8a2242359dcc8fac64193a722d" alt="BOS ARSA"></a>
-<a class="oe8y-li" href="https://www.sota.org.uk/" target="_blank" title="SOTA"><img src="https://cdn-bio.qrz.com/l/oe8yml/900px_SOTA_Logo_svg.png" alt="SOTA"></a>
-<a class="oe8y-li" href="https://pota.app/" target="_blank" title="POTA"><img src="https://cdn-bio.qrz.com/l/oe8yml/300px_pota_logo.png" alt="POTA"></a>
+<div class="oe8y-g1"><div class="oe8y-c" style="border-color:#7a5d12">
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">oe8jota</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">next generation</span></div>
+<div class="oe8y-about">
+<img src="https://cdn-bio.qrz.com/a/oe8jota/GPT_Image_Oct_5_2026_12_18_52_PM.png" alt="JOTA-JOTI" style="width:120px;height:auto;border-radius:6px;border:2px solid #21402b;flex-shrink:0">
+<div class="oe8y-atxt">
+<div style="font-size:clamp(1.6rem,6vw,2.4rem);font-weight:900;letter-spacing:6px;color:#fbbf24;line-height:1.1;text-shadow:0 0 14px rgba(251,191,36,.35)"><a href="https://www.qrz.com/db/OE8JOTA" target="_blank" style="color:#fbbf24;border:none">OE8JOTA</a></div>
+<p style="color:#fbbf24;font-style:italic;margin:6px 0 10px;font-size:.84rem">&ldquo;A Peaceful and Inclusive World&rdquo; &middot; JOTA-JOTI 2026</p>
+<p>Scouting meets amateur radio: every October the <strong>Jamboree on the Air</strong> brings young scouts on the air, and we make sure they have a station to talk from. Also home of the <strong>Jambuleers on the Air</strong>.</p>
+<div class="oe8y-bg"><span class="oe8y-b bv">JOTA-JOTI</span><span class="oe8y-b bv">Jambuleers on the Air</span><span class="oe8y-b bv">Scouting &amp; Ham Radio</span></div>
+<p style="margin-top:12px"><a href="https://www.qrz.com/db/OE8JOTA" target="_blank" style="font-weight:700">&rarr; qrz.com/db/OE8JOTA</a></p>
+</div>
 </div>
 </div></div>
 <div class="oe8y-g1"><div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ig">&#10003;</span><span class="oe8y-ct">QSL &amp; Logging</span></div>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">s59veg</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">Radioklub Vegova &middot; Ljubljana, Slovenia</span></div>
+<div class="oe8y-about">
+<a href="https://www.s59veg.si/" target="_blank" style="border:none;flex-shrink:0"><img src="https://www.s59veg.si/icon.png" alt="S59VEG Radioklub Vegova" style="width:84px;height:84px;border-radius:8px;border:2px solid #21402b;background:#0a0f0b;padding:8px;display:block"></a>
+<div class="oe8y-atxt">
+<p>A cool club worth knowing: <strong>S59VEG</strong> (also <strong>S56V</strong>) is a student ham radio club at the Vegova school in Ljubljana, and I&rsquo;m a proud member.</p>
+<p>They get young people on the air with a yearly licence course (taught online via Discord so nobody misses out), their own club room, and activations like JOTA-JOTI. This is how you grow the hobby: do it together, start early, have fun.</p>
+<div class="oe8y-bg"><a class="oe8y-b bv" href="https://www.s59veg.si/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; s59veg.si</a><a class="oe8y-b bv" href="https://www.s59veg.si/discord" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Discord</a><a class="oe8y-b bv" href="https://www.instagram.com/radioklub.vegova" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Instagram</a><a class="oe8y-b bv" href="https://www.facebook.com/radioklub.vegova" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; Facebook</a></div>
+</div>
+</div>
+</div></div>
+<div class="oe8y-g1"><div class="oe8y-c">
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">bos-arsa</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">Radio for emergency and security services</span></div>
+<a href="https://bosarsa.oeradio.at/" target="_blank" style="border:none;display:block;margin-bottom:12px"><img src="https://bosarsa.oeradio.at/logo.webp?v=2" alt="BOS-ARSA" style="width:200px;max-width:100%;height:auto;border-radius:8px;border:2px solid #21402b;background:#0a0f0b;padding:8px;display:block"></a>
+<p style="font-size:.88rem;margin-bottom:.9rem">Amateur radio also matters when everything else fails. <strong>BOS-ARSA</strong> brings licensed hams from authorities and organisations with security tasks together (police, fire brigades, Red Cross, mountain rescue, military) and trains emergency communication in regular nets on 2&nbsp;m and shortwave.</p>
+<div class="oe8y-bg"><a class="oe8y-b bv" href="https://bosarsa.oeradio.at/" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; bosarsa.oeradio.at</a></div>
+</div></div>
+<div class="oe8y-g1"><div class="oe8y-c">
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">firac</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">Railway hams &middot; Carinthia</span></div>
+<div class="oe8y-about">
+<a href="https://qsl.net/firac-oe/index.htm" target="_blank" style="border:none;flex-shrink:0"><img src="https://qsl.net/firac-oe/index_htm_files/2605.png" alt="FIRAC OE" style="height:120px;width:auto;border-radius:8px;border:2px solid #21402b;background:#e8f5ec;padding:8px;display:block"></a>
+<div class="oe8y-atxt">
+<p><strong>FIRAC OE</strong> is the club of railway people who are radio amateurs, and everyone else is welcome too. Three club stations (OE5XBB, OE7XBB, <a href="https://www.qrz.com/db/OE8XBB" target="_blank">OE8XBB</a>), contests, licence exam courses and regular get-togethers to swap experience. In Carinthia we use the Dobratsch repeaters seamlessly via <strong><a href="https://www.qrz.com/db/OE8URQ" target="_blank">OE8URQ</a></strong>.</p>
+<div class="oe8y-bg"><a class="oe8y-b bv" href="https://qsl.net/firac-oe/index.htm" target="_blank" style="border-bottom:1px solid rgba(251,191,36,.28)">&rarr; FIRAC OE</a></div>
+</div>
+</div>
+</div></div>
+<div class="oe8y-g1"><div class="oe8y-c">
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">qsl</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">&amp; logging</span></div>
 <div class="oe8y-qg">
-<span class="oe8y-qb qa">&#10003; QRZ.com &mdash; auto</span><span class="oe8y-qb qa">&#10003; Wavelog &mdash; auto</span><span class="oe8y-qb qa">&#10003; ClubLog &mdash; auto</span><span class="oe8y-qb qm">&#9675; LoTW &mdash; weekly</span>
+<span class="oe8y-qb qa">&#10003; QRZ.com: auto</span><span class="oe8y-qb qa">&#10003; Wavelog: auto</span><span class="oe8y-qb qa">&#10003; ClubLog: auto</span><span class="oe8y-qb qm">&#9675; LoTW: weekly</span>
 </div>
-<div style="background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.2);border-radius:8px;padding:10px 14px;margin-top:1rem"><p style="color:#94a3b8;font-size:.82rem;line-height:1.6">&#9660; <strong style="color:#f1f5f9">Instant QSL:</strong> Search your callsign in the <strong style="color:#f1f5f9">Logbuch</strong> below &rarr; click <strong style="color:#3b82f6">QSL &#8595;</strong> &rarr; download &amp; print your personal card instantly. No registration, no wait.</p></div>
+<div style="background:rgba(251,191,36,.06);border:1px dashed rgba(251,191,36,.35);border-radius:6px;padding:10px 14px;margin-top:1rem"><p style="color:#8fb59b;font-size:.8rem;line-height:1.6">&#9660; <strong style="color:#fbbf24">Instant QSL:</strong> Search your callsign in the <strong style="color:#e6f5ea">Logbuch</strong> below &rarr; click <strong style="color:#4ade80">QSL &#8595;</strong> &rarr; download &amp; print your personal card instantly. No registration, no wait.</p></div>
 </div></div>
 <div class="oe8y-g1"><div class="oe8y-c">
-<div class="oe8y-ch"><span class="oe8y-ci ig">&#9741;</span><span class="oe8y-ct">Logbuch &mdash; OE8YML</span></div>
-<div style="border-radius:8px;overflow:hidden;border:1px solid #334155"><iframe src="https://oeradio.at/logsearch.php" height="1100" style="width:100%;border:none;display:block" loading="lazy"></iframe></div>
-<p style="color:#64748b;font-size:.78rem;margin-top:.75rem">Powered by <a href="https://wavelog.oeradio.at" target="_blank" style="color:#3b82f6;font-weight:600">wavelog.oeradio.at</a> &mdash; want your own? <a href="mailto:kontakt@oeradio.at" style="color:#3b82f6;font-weight:600">drop me a mail</a></p>
+<div class="oe8y-ch"><span class="t1">&lt;</span><span class="t2">logbuch</span><span class="t1">&gt;</span> <span style="color:#6b8f77;font-weight:400;font-size:.8rem">OE8YML</span></div>
+<div style="border-radius:6px;overflow:hidden;border:1px solid #21402b"><iframe src="https://oeradio.at/logsearch.php" height="1100" style="width:100%;border:none;display:block" loading="lazy"></iframe></div>
+<p style="color:#6b8f77;font-size:.76rem;margin-top:.75rem">Powered by <a href="https://wavelog.oeradio.at" target="_blank" style="font-weight:700">wavelog.oeradio.at</a>. Want your own? <a href="mailto:kontakt@oeradio.at" style="font-weight:700">drop me a mail</a></p>
 </div></div>
 <div style="text-align:center;padding:2rem 1rem 1rem">
-<div style="font-family:'Courier New',monospace;font-size:clamp(2rem,6vw,3rem);font-weight:900;color:#3b82f6;line-height:1">73</div>
-<div style="font-family:'Courier New',monospace;color:#64748b;font-size:.85rem;letter-spacing:3px;margin-top:8px">de OE8YML</div>
-<p style="color:#64748b;font-size:.75rem;margin-top:1.5rem">Powered by <a href="https://oeradio.at" target="_blank" style="color:#3b82f6;font-weight:600">OERadio.AT</a></p>
+<div style="color:#3d6b4c;font-size:.85rem">&lt;/oe8yml&gt;</div>
+<div style="font-size:clamp(2.2rem,7vw,3.4rem);font-weight:900;color:#4ade80;line-height:1.2;text-shadow:0 0 14px rgba(74,222,128,.4)">73</div>
+<div style="color:#6b8f77;font-size:.85rem;letter-spacing:3px;margin-top:6px">de OE8YML</div>
+<p style="color:#5b7f67;font-size:.74rem;margin-top:1.5rem">Powered by <a href="https://oeradio.at" target="_blank" style="font-weight:700">OERadio.AT</a></p>
 </div>
 </div>
